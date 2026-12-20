@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Projectile
+  - Hazard
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 332801859
+    locked: 0
+  - name: Platforms
+    uniqueID: 770560376
+    locked: 0
+  - name: Hazards
+    uniqueID: 1437772834
+    locked: 0
+  - name: Items
+    uniqueID: 938831746
+    locked: 0
+  - name: Characters
+    uniqueID: 751597307
+    locked: 0
+  - name: Projectiles
+    uniqueID: 674036252
+    locked: 0
+  - name: Particles
+    uniqueID: 323855370
+    locked: 0
+  - name: UI
+    uniqueID: 1090805856
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
